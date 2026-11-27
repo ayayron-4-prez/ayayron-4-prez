@@ -9,8 +9,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/ayaron-4-prez" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ayaron-4-prez" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/1tv91hqbmx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="1tv91hqbmx" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/ayayron-4-prez" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ayaron-4-prez" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/1tv91hqbmx" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="1tv91hqbmx" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
