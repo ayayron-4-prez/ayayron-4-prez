@@ -1,10 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aaron.</h1>
-<h3 align="center">A passionate Systems and Computer Vision Engineer from Ethiopia.</h3>
+<h3 align="center">Computer Scientist | Machine Learning Researcher | Computer Vision Researcher | Rust🦀 Dev (Rustacean) | Python🐍 Back-end Dev</h3>
 
-- 🌱 I’m currently learning **Rust, Python, and TypeScript.**
-
-- 💬 Ask me about **Science, Machine Learning, Computer Vision, History, and Geopolitics.**
-
+- 💬 I like to obsessively study and write about **Science, Computers, Programming, AI/Machine Learning, Computer Vision, History, Geopolitics, etc.**
 - 📫 How to reach me **aaronabrahamxx47@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
